@@ -20,7 +20,7 @@
     }
   ],
   "description": "Analysis software (MIT) and simulation and aggregate reference tables (CC BY 4.0) for a study of stability inference from postural sway. Original participant records are excluded. See README for source dataset citations and reproduction instructions.",
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "postural sway",
     "stability",

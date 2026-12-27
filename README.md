@@ -13,6 +13,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 bash run.sh simulation
+python verify.py --simulation
 ~~~
 
 This first stage needs no human data. It builds the root library and runs calibration, 13 simulation scenarios with 1,000 replicates per scenario, prescribed-root examples, numerical enclosures and finite-band calculations. Compare V3/results/formal_sim.csv and formal_epsilon.csv with the same files in reference/. The equal-spectrum control uses the common geometric-mean spectrum.
@@ -29,6 +30,7 @@ After simulation, run the following in order. Skip the download if a verified ra
 ~~~bash
 bash scripts/sources.sh
 bash run.sh empirical
+python verify.py
 bash run.sh figures
 ~~~
 
