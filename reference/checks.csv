@@ -1,0 +1,345 @@
+measure,position,recomputed_or_archived,target,matches
+roots count max error residual winding,1,813.0,813,True
+roots count max error residual winding,2,6.428932332083544e-13,6.43e-13,True
+roots count max error residual winding,3,2.5878708769258276e-12,2.59e-12,True
+roots count max error residual winding,4,0.0,0,True
+roots count max error residual winding,5,1.0,>0,True
+grid counts,1,399.0,399,True
+grid counts,2,402.0,402,True
+Figure 1,1,1.4969907533642717,1.497,True
+Figure 1,2,0.9775347299597682,0.978,True
+Figure 1,3,2.1506820943267915,2.151,True
+Figure 1,4,-0.5194560234045035,-0.519,True
+Figure 1,5,0.6536913409625198,0.654,True
+Figure 2,1,0.118063535836305,.1181,True
+Figure 2,2,0.2440909262036387,.2441,True
+Figure 2,3,0.9254037163285196,.9254,True
+prescribed gains,1,9.778865371133596,9.778865,True
+prescribed gains,2,4.221150948156045,4.221151,True
+prescribed gains,3,9.113600466430384,9.113600,True
+prescribed gains,4,3.120809552439632,3.120810,True
+prescribed gains,5,0.9969907533644212,.997,True
+prescribed gains,6,1.9969907533644211,1.997,True
+prescribed gains,7,0.1630260124749025,.1630,True
+enclosure,1,0.1630260122372191,>.16302,True
+enclosure,2,0.1633788959009637,<.16339,True
+search,1,3.0,3,True
+search,2,0.0,0,True
+search,3,0.1649967121486339,.1650,True
+double root,1,0.2222171371491073,.2222,True
+double root,2,1.5299344922059532,1.5299,True
+double root,3,0.0005924490965491,.000592,True
+double root,4,0.000150637887365,.000151,True
+oracle %,1,46.620315673672216,46.6,True
+oracle %,2,47.2025,47.2,True
+oracle %,3,18.328682418004743,18.3,True
+oracle %,4,23.80749999999999,23.8,True
+calibration,1,0.0121618553779035,.01216,True
+Table 1 gain,1,99.1,99.1,True
+Table 1 gain,2,39.2,39.2,True
+Table 1 gain,3,1.2261732710109392,1.23,True
+Table 1 feedback,1,99.5,99.5,True
+Table 1 feedback,2,42.0,42.0,True
+Table 1 feedback,3,1.2335991281048373,1.23,True
+Table 1 stiff,1,99.1,99.1,True
+Table 1 stiff,2,95.7,95.7,True
+Table 1 stiff,3,1.7776237532440102,1.78,True
+Table 1 scale,1,99.2,99.2,True
+Table 1 scale,2,99.2,99.2,True
+Table 1 scale,3,1.1069411666323803,1.11,True
+Table 1 colour,1,81.3,81.3,True
+Table 1 colour,2,81.3,81.3,True
+Table 1 colour,3,1.141856320735291,1.14,True
+Table 1 delay,1,64.9,64.9,True
+Table 1 delay,2,24.6,24.6,True
+Table 1 delay,3,1.1601272598325374,1.16,True
+Table 1 combined,1,70.0,70.0,True
+Table 1 combined,2,32.0,32.0,True
+Table 1 combined,3,1.06991540956311,1.07,True
+Table 1 floor,1,76.0,76.0,True
+Table 1 floor,2,76.0,76.0,True
+Table 1 floor,3,1.2298353637546775,1.23,True
+gain simulation,1,664.0,664,True
+gain simulation,2,528.0,528,True
+gain simulation,3,135.99999999999997,136,True
+gain simulation,4,79.51807228915662,79.5,True
+gain simulation,5,76.28275142147379,76.3,True
+gain simulation,6,82.41380177317595,82.4,True
+gain simulation,7,46.08433734939759,46.1,True
+gain simulation,8,54.96987951807228,55.0,True
+simulation controls,1,2.0,2,True
+simulation controls,2,135.0,135,True
+simulation controls,3,11.52110401388301,11.5,True
+simulation controls,4,15.75825958292349,15.8,True
+simulation controls,5,52.0,52,True
+simulation controls,6,998.0,998,True
+simulation controls,7,964.0,964,True
+simulation controls,8,4.0,4,True
+simulation controls,9,44.1,44.1,True
+H subjects + trials,1,163.0,163,True
+H subjects + trials,2,1930.0,1930,True
+H subjects + trials,3,160.0,160,True
+H subjects + trials,4,158.0,158,True
+H Age sex,1,47.54430379746835,47.5,True
+H Age sex,2,22.94171796344989,22.9,True
+H Age sex,3,114.0,114,True
+H COP reconstruction maximum,1,6.154336603003685e-06,<.001,True
+missing triples,1,0.0,0,True
+missing triples,2,2.0,2,True
+missing triples,3,9.0,9,True
+missing triples,4,15.0,15,True
+missing cases,1,5.0,5,True
+missing cases,2,65.23333333333333,65.2,True
+missing cases,3,7.315195939586914,7.32,True
+missing cases,4,4.597705546003363,4.60,True
+H Table 2 median Q1 Q3 ICC n,1,4.225058868945835,4.23,True
+H Table 2 median Q1 Q3 ICC n,2,3.381738692915456,3.38,True
+H Table 2 median Q1 Q3 ICC n,3,5.162257405103365,5.16,True
+H Table 2 median Q1 Q3 ICC n,4,0.7108787481859221,.71,True
+H Table 2 median Q1 Q3 ICC n,5,163.0,163,True
+H Table 2 median Q1 Q3 ICC n,6,4.63848431945895,4.64,True
+H Table 2 median Q1 Q3 ICC n,7,3.5826000538373153,3.58,True
+H Table 2 median Q1 Q3 ICC n,8,5.693288866663342,5.69,True
+H Table 2 median Q1 Q3 ICC n,9,0.638714840068594,.64,True
+H Table 2 median Q1 Q3 ICC n,10,162.0,162,True
+H Table 2 median Q1 Q3 ICC n,11,10.19384629422228,10.19,True
+H Table 2 median Q1 Q3 ICC n,12,8.414045768015168,8.41,True
+H Table 2 median Q1 Q3 ICC n,13,11.955389804198758,11.96,True
+H Table 2 median Q1 Q3 ICC n,14,0.691305413514577,.69,True
+H Table 2 median Q1 Q3 ICC n,15,160.0,160,True
+H Table 2 median Q1 Q3 ICC n,16,11.049550971102057,11.05,True
+H Table 2 median Q1 Q3 ICC n,17,9.22698948701993,9.23,True
+H Table 2 median Q1 Q3 ICC n,18,12.829212158398233,12.83,True
+H Table 2 median Q1 Q3 ICC n,19,0.7565933143522297,.76,True
+H Table 2 median Q1 Q3 ICC n,20,158.0,158,True
+H Table 3 n delta LL UL,1,158.0,158,True
+H Table 3 n delta LL UL,2,-0.003995258927908548,-.0040,True
+H Table 3 n delta LL UL,3,-0.011601743997987883,-.0116,True
+H Table 3 n delta LL UL,4,0.0034918785305970367,.0035,True
+H Table 3 n delta LL UL,5,141.0,141,True
+H Table 3 n delta LL UL,6,-0.004476956812833692,-.0045,True
+H Table 3 n delta LL UL,7,-0.013274236836908987,-.0133,True
+H Table 3 n delta LL UL,8,0.0038628488745424674,.0039,True
+H Table 3 n delta LL UL,9,158.0,158,True
+H Table 3 n delta LL UL,10,-0.007222413170851596,-.0072,True
+H Table 3 n delta LL UL,11,-0.015580153839841003,-.0156,True
+H Table 3 n delta LL UL,12,0.0014116503882743725,.0014,True
+H Table 3 n delta LL UL,13,158.0,158,True
+H Table 3 n delta LL UL,14,-0.003457406667958844,-.0035,True
+H Table 3 n delta LL UL,15,-0.010522245952487679,-.0105,True
+H Table 3 n delta LL UL,16,0.0033792234711986055,.0034,True
+H M1 MALE MAE bias,1,0.15244952291027716,.1524,True
+H M1 MALE MAE bias,2,1.6479071489639991,1.65,True
+H M1 MALE MAE bias,3,-0.0643483569984379,-.0643,True
+H M2 MALE MAE bias,1,0.21216931117685447,.2122,True
+H M2 MALE MAE bias,2,2.4062278971073394,2.41,True
+H M2 MALE MAE bias,3,-0.024454131196307374,-.0245,True
+H M6 MALE MAE bias,1,0.20817405224894592,.2082,True
+H M6 MALE MAE bias,2,2.402337730693829,2.40,True
+H M6 MALE MAE bias,3,-0.010789315637900967,-.0108,True
+H fallback and calibration,1,17.0,17,True
+H fallback and calibration,2,10.759493670886076,10.8,True
+H fallback and calibration,3,0.3932531834507232,.393,True
+H fallback and calibration,4,0.4052223009572255,.405,True
+wins ties losses separation,1,64.0,64,True
+wins ties losses separation,2,34.0,34,True
+wins ties losses separation,3,60.0,60,True
+wins ties losses separation,4,0.012343926749046488,.0123,True
+missing bound,1,-0.004135406963353783,>-.00414,True
+missing bound,2,-0.0037552294192655924,<-.00375,True
+H AP ML ratio and age,1,1.0247555857163722,1.025,True
+H AP ML ratio and age,2,0.9795679307179513,.980,True
+H AP ML ratio and age,3,1.069944292212661,1.070,True
+H AP ML ratio and age,4,1.1308175744052844,1.131,True
+H AP ML ratio and age,5,1.0874009676887637,1.087,True
+H AP ML ratio and age,6,1.173745527016053,1.174,True
+H AP ML ratio and age,7,0.022491294931691556,.0225,True
+H boundary and ambiguity,1,76.0,76,True
+H boundary and ambiguity,2,101.0,101,True
+H boundary and ambiguity,3,61.0,61,True
+H boundary and ambiguity,4,1.6366109200140484,1.64,True
+H boundary and ambiguity,5,2.22436207568662,2.22,True
+H addition and omission,1,-0.0557245293386687,-.0557,True
+H addition and omission,2,-0.0731514764317746,-.0732,True
+H addition and omission,3,-0.038758224816093,-.0388,True
+H addition and omission,4,0.0844878145743612,.0845,True
+H addition and omission,5,0.1352133731717395,.1352,True
+H addition and omission,6,-0.0507255585973783,-.0507,True
+H addition and omission,7,-0.0567638301847932,-.0568,True
+H addition and omission,8,-0.0444826579599979,-.0445,True
+H addition and omission,9,-0.0388476767982979,-.0388,True
+H carry,1,0.1337752617963026,.1338,True
+H carry,2,0.0186742611139745,.0187,True
+H carry,3,0.002311860881099,.0023,True
+H carry,4,0.0353672502015627,.0354,True
+H carry,5,0.8760762942659012,.8761,True
+H refine and continuous,1,115.0,115,True
+H refine and continuous,2,61.0,61,True
+H refine and continuous,3,0.0,0,True
+H refine and continuous,4,0.20852903443438783,.2085,True
+H refine and continuous,5,0.2138186249514426,.2138,True
+H shared spectra,1,1.2323296099251653,1.232,True
+H shared spectra,2,0.9786976361518533,.979,True
+H shared spectra,3,1.4972401550483168,1.497,True
+H shared spectra,4,0.6799354020016434,.680,True
+H shared spectra,5,0.8304074098229399,.830,True
+H shared spectra,6,0.040957033052309244,.041,True
+H shared spectra,7,108.0,108,True
+H shared spectra,8,0.0714126894303656,.0714,True
+H shared spectra,9,9.0,9,True
+H shared spectra,10,4.0,4,True
+P subjects + trials,1,49.0,49,True
+P subjects + trials,2,588.0,588,True
+P subjects + trials,3,49.0,49,True
+P subjects + trials,4,49.0,49,True
+P Age sex,1,45.927142857142854,45.9,True
+P Age sex,2,20.635013831672936,20.6,True
+P Age sex,3,23.0,23,True
+P COP reconstruction maximum,1,0.0181076315702855,<.019,True
+P Table 2 median Q1 Q3 ICC n,1,4.527652859097599,4.53,True
+P Table 2 median Q1 Q3 ICC n,2,3.6587718054301024,3.66,True
+P Table 2 median Q1 Q3 ICC n,3,5.682999715799409,5.68,True
+P Table 2 median Q1 Q3 ICC n,4,0.5781884075900342,.58,True
+P Table 2 median Q1 Q3 ICC n,5,49.0,49,True
+P Table 2 median Q1 Q3 ICC n,6,4.749471517354072,4.75,True
+P Table 2 median Q1 Q3 ICC n,7,4.173225220167153,4.17,True
+P Table 2 median Q1 Q3 ICC n,8,5.7544795358982,5.75,True
+P Table 2 median Q1 Q3 ICC n,9,0.4637964443777886,.46,True
+P Table 2 median Q1 Q3 ICC n,10,49.0,49,True
+P Table 2 median Q1 Q3 ICC n,11,8.745554146805443,8.75,True
+P Table 2 median Q1 Q3 ICC n,12,7.858761812817195,7.86,True
+P Table 2 median Q1 Q3 ICC n,13,11.458112660520843,11.46,True
+P Table 2 median Q1 Q3 ICC n,14,0.7077582672431811,.71,True
+P Table 2 median Q1 Q3 ICC n,15,49.0,49,True
+P Table 2 median Q1 Q3 ICC n,16,9.873846510995184,9.87,True
+P Table 2 median Q1 Q3 ICC n,17,8.932902900258359,8.93,True
+P Table 2 median Q1 Q3 ICC n,18,11.601766606421883,11.60,True
+P Table 2 median Q1 Q3 ICC n,19,0.810006262643023,.81,True
+P Table 2 median Q1 Q3 ICC n,20,49.0,49,True
+P Table 3 n delta LL UL,1,49.0,49,True
+P Table 3 n delta LL UL,2,-0.004108591745556011,-.0041,True
+P Table 3 n delta LL UL,3,-0.012968500067956381,-.0130,True
+P Table 3 n delta LL UL,4,0.0042043937766449695,.0042,True
+P Table 3 n delta LL UL,5,45.0,45,True
+P Table 3 n delta LL UL,6,-0.004473799900716545,-.0045,True
+P Table 3 n delta LL UL,7,-0.014299518528575274,-.0143,True
+P Table 3 n delta LL UL,8,0.00452345386493632,.0045,True
+P Table 3 n delta LL UL,9,49.0,49,True
+P Table 3 n delta LL UL,10,-0.010020904947226452,-.0100,True
+P Table 3 n delta LL UL,11,-0.022577251158411884,-.0226,True
+P Table 3 n delta LL UL,12,0.0015162266039791801,.0015,True
+P Table 3 n delta LL UL,13,49.0,49,True
+P Table 3 n delta LL UL,14,-0.007355454338043418,-.0074,True
+P Table 3 n delta LL UL,15,-0.02063432067183408,-.0206,True
+P Table 3 n delta LL UL,16,0.00432046292641057,.0043,True
+P M1 MALE MAE bias,1,0.156126089100943,.1561,True
+P M1 MALE MAE bias,2,1.5390012463361225,1.54,True
+P M1 MALE MAE bias,3,-0.10068315870492257,-.1007,True
+P M2 MALE MAE bias,1,0.19180548889750226,.1918,True
+P M2 MALE MAE bias,2,1.932828177621666,1.93,True
+P M2 MALE MAE bias,3,-0.07718447505485163,-.0772,True
+P M6 MALE MAE bias,1,0.18769689715194623,.1877,True
+P M6 MALE MAE bias,2,1.9235466315144956,1.92,True
+P M6 MALE MAE bias,3,-0.0636805073862233,-.0637,True
+P fallback and calibration,1,4.0,4,True
+P fallback and calibration,2,8.16326530612245,8.2,True
+P fallback and calibration,3,0.5298119081977676,.530,True
+P fallback and calibration,4,0.5315321913540126,.532,True
+P AP ML ratio and age,1,1.0802413355924958,1.080,True
+P AP ML ratio and age,2,1.0101430906185362,1.010,True
+P AP ML ratio and age,3,1.1517708837909493,1.152,True
+P AP ML ratio and age,4,1.151517141186271,1.152,True
+P AP ML ratio and age,5,1.060181735537319,1.060,True
+P AP ML ratio and age,6,1.251246274529704,1.251,True
+P AP ML ratio and age,7,-0.0010878507106905062,-.0011,True
+P boundary and ambiguity,1,30.0,30,True
+P boundary and ambiguity,2,39.0,39,True
+P boundary and ambiguity,3,17.0,17,True
+P boundary and ambiguity,4,1.4166167794597313,1.42,True
+P boundary and ambiguity,5,2.2722081685927416,2.27,True
+P addition and omission,1,-0.0315708080510032,-.0316,True
+P addition and omission,2,-0.0597658840788124,-.0598,True
+P addition and omission,3,-0.0046298120791401,-.0046,True
+P addition and omission,4,0.0940464122532897,.0940,True
+P addition and omission,5,0.1399676061659014,.1400,True
+P addition and omission,6,-0.0459211939126117,-.0459,True
+P addition and omission,7,-0.0583420772797634,-.0583,True
+P addition and omission,8,-0.0337332416396081,-.0337,True
+P addition and omission,9,-0.032464665662452,-.0325,True
+P carry,1,0.178225695015402,.1782,True
+P carry,2,-0.022099605914459,-.0221,True
+P carry,3,-0.0600285594642179,-.0600,True
+P carry,4,0.0163780475296657,.0164,True
+P carry,5,0.7668093298675576,.7668,True
+P refine and continuous,1,42.0,42,True
+P refine and continuous,2,26.0,26,True
+P refine and continuous,3,0.0,0,True
+P refine and continuous,4,0.18732213408554377,.1873,True
+P refine and continuous,5,0.18379397722543014,.1838,True
+P shared spectra,1,1.1689681391355768,1.169,True
+P shared spectra,2,0.9002628462687744,.900,True
+P shared spectra,3,1.6070048418050704,1.607,True
+P shared spectra,4,0.6325728795088239,.633,True
+P shared spectra,5,0.8731067633964973,.873,True
+P shared spectra,6,0.02194201086219529,.022,True
+P shared spectra,7,37.0,37,True
+P shared spectra,8,0.0715368561392851,.0715,True
+P shared spectra,9,7.0,7,True
+P shared spectra,10,1.0,1,True
+nested,1,0.18177336228309787,.1818,True
+nested,2,0.1016832705665902,.1017,True
+nested,3,0.10211181547328574,.1021,True
+likelihood 1,1,85.39999999999999,85.4,True
+likelihood 1,2,0.7579475553505637,.758,True
+offgrid 1,1,666.0,666,True
+offgrid 1,2,80.93093093093093,80.9,True
+offgrid 1,3,1.2779042607881215,1.28,True
+likelihood 2,1,94.39999999999999,94.4,True
+likelihood 2,2,0.876232283443696,.876,True
+likelihood 4,1,95.6,95.6,True
+likelihood 4,2,0.9183442549961078,.918,True
+offgrid 4,1,666.0,666,True
+offgrid 4,2,78.52852852852853,78.5,True
+offgrid 4,3,1.409932988742049,1.41,True
+motion counts,1,588.0,588,True
+motion counts,2,14.0,14,True
+motion counts,3,568.0,568,True
+motion counts,4,144.0,144,True
+motion counts,5,145.0,145,True
+motion counts,6,138.0,138,True
+motion counts,7,141.0,141,True
+NRMSE 0,1,0.14727620576021153,.147,True
+NRMSE 0,2,0.12545481960422467,.125,True
+NRMSE 0,3,0.0880746270673872,.088,True
+NRMSE 0,4,0.0777565291255039,.078,True
+NRMSE 1,1,0.14727620576021153,.147,True
+NRMSE 1,2,0.12545481960422467,.125,True
+NRMSE 1,3,0.08781042893780469,.088,True
+NRMSE 1,4,0.0778217477237039,.078,True
+NRMSE 2,1,0.14727620576021153,.147,True
+NRMSE 2,2,0.12310471372881289,.123,True
+NRMSE 2,3,0.08633048721877136,.086,True
+NRMSE 2,4,0.07788696632190391,.078,True
+full channels,1,35.0,35,True
+full channels,2,22.0,22,True
+full channels,3,30.0,30,True
+full channels,4,0.3967966201794404,.40,True
+full channels,5,3.349971339810155,3.35,True
+low channels,1,21.0,21,True
+low channels,2,17.0,17,True
+low channels,3,17.0,17,True
+low channels,4,0.2343672596498582,.23,True
+low channels,5,0.2044846125248725,.20,True
+motion 43,1,43.0,43,True
+motion 43,2,0.1100129347532366,.1100,True
+motion 43,3,0.1050768385713826,.1051,True
+motion 43,4,-0.0049360961818539,-.00494,True
+motion 43,5,-0.0064992031139776,-.00650,True
+motion 43,6,-0.0035518570980202,-.00355,True
+motion 43,7,39.0,39,True
+refitted 43,1,-0.0031950177183183,-.00320,True
+refitted 43,2,-0.004261723378728,-.00426,True
+refitted 43,3,-0.0022242732397142,-.00222,True
+refitted 43,4,36.0,36,True
+motion 44,1,-0.0052148677530178,-.00521,True
+motion 44,2,-0.0034239797213784,-.00342,True

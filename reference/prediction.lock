@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-26T23:02:34.623687+08:00",
+  "sha256": {
+    "PAPER_PLAN.md": "7d8e3934be5e890ae6e1f2d0a8ea3295c695aa6256d7c91cf96b546bea480d9e",
+    "results/sim.lock": "b28c544c2f4ab443fa3aa7d47d396b52eb3bbaf022a60864c72ffd0215492368",
+    "results/formal_sim.csv": "8b9b9fca1d2ff2ef068f1a6e64d9517624a887a485cb707961c6372068c85255",
+    "results/roots.csv": "b2196dc0f1417f86330ec34151f7981a97d6bd5c039a05f219dd1d023315bd3a",
+    "results/empirical_protocol.txt": "e9b17d09d22d6fd72dc6e75a83ba71ef0d8d7de8c8ab18db3ea7e41abb46aaaf",
+    "scripts/predict.py": "2bb0128fc2182966bfd057a3645e70283d487247e856590c6d5c92bbc1efc212",
+    "scripts/model.py": "1d102a1e46db7921485b082c093b0b9f2ac496a0c97310aed4674822a6b8d470",
+    "scripts/features.py": "29572254b8cd803d3bad07b2a05f7eae87e1b69fa2b6c4aeff0f5bd9001922fc",
+    "scripts/dynamics.py": "6f7c0d675d984bee95907b298acc9676f8495e56df452623bfcde4c43c9624e9",
+    "scripts/evaluate.py": "0bc8a71f96cf45cf185d15b3609578045aacef2d1fd6cad9f9b7f55b7e849669",
+    "scripts/freeze.py": "80790ecb275ce6bb32bfc84444e63557be6bde0852645604cd85805e10b90d27",
+    "results/Hmeta.csv": "930088499555ab6cceb71e865ccb7694c9d03deb51a43c2b3a2fe10ae8b09849",
+    "results/Hinputs.csv": "dc2a6cef9f63704d1cab045bfb03ca05786788a1076b47b8d22c2e1219535308",
+    "results/Hinputs.npz": "e18092f8ba28b10061bca1eaa2e42d2515fa6921b1f515172309ef97f9135180",
+    "results/Hmt_pred.csv": "dd4b27c5e658a4be682cf0d06089aecf4b54a9fcdcd88f42500037471b22503f",
+    "results/Hmt50_pred.csv": "5fdef84be15e2f2d41bd7ad8bed225984951642142f6da32587fdc25f2235572",
+    "results/Hwelch_pred.csv": "323e9ac37116b8ff3f511995b47ec1f4930e636d24020cfe05f5d8ac5a8ce7f1",
+    "results/Pmeta.csv": "ca41e4371edc07d5fcefc8abf73f8f3fcb089c0414a1e1bd03a664fafb3063c2",
+    "results/Pinputs.csv": "2667c82c7e2783b17610d3e831071b607a0f19436e30a81291dd09c185253fd5",
+    "results/Pinputs.npz": "c54fb5ccf9974af91beebd97c19819cc8f7a4f7b63a16c7439afbe8824a52b85",
+    "results/Pmt_pred.csv": "6f92d1720ae98e7378e43dd76dd837d67afe277684d11f5dff88bbac3851c9f9",
+    "results/Pmt50_pred.csv": "8618766fe60151f9e46c3b26667b2f6198802b3c1bf3778aaf524c3f8c69c950",
+    "results/Pwelch_pred.csv": "b962879ca2f7a45281e8c01bbefe2b336ee628dc2b795866d799242755d7edff"
+  }
+}

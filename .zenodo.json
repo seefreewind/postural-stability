@@ -1,0 +1,30 @@
+{
+  "title": "Limits of stability inference from postural sway under unknown coloured disturbances",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zha, Yi",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Lin, Da",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zhuang, Jinfei",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    }
+  ],
+  "description": "Analysis software (MIT) and simulation and aggregate reference tables (CC BY 4.0) for a study of stability inference from postural sway. Original participant records are excluded. See README for source dataset citations and reproduction instructions.",
+  "license": "MIT",
+  "keywords": [
+    "postural sway",
+    "stability",
+    "identifiability",
+    "coloured disturbances"
+  ]
+}

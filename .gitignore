@@ -1,0 +1,12 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/
+raw/
+results/
+logs/
+figures/
+V5/numeric/checks.csv
+*.npz
+*.log
